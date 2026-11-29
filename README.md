@@ -18,3 +18,7 @@ Find rows in `storage/datasets/default/`. Each includes the 14-digit UTC capture
 The example produced two capture rows on November 29, 2026, including [the January 20, 2002 capture](https://web.archive.org/web/20020120142510/http://example.com:80/). The run was verified both locally and in the Apify Node 22 base image.
 
 Contact [Jeremy Carter](mailto:jeremy@jeremycarter.ca).
+
+## Support maintenance
+
+If this tool helps your work, you can make a one-time contribution or support ongoing maintenance through [GitHub Sponsors](https://github.com/sponsors/defcron).
