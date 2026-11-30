@@ -19,6 +19,18 @@ The example produced two capture rows on November 29, 2026, including [the Janua
 
 Contact [Jeremy Carter](mailto:jeremy@jeremycarter.ca).
 
+## Store pricing
+
+For a paid listing, select pay per event in Apify Console and define a
+`capture-row` event. The Actor records one event per exported capture and
+respects the run's maximum charge. A lookup that returns zero captures records
+zero capture events. Apify displays the configured price on the listing.
+
+To simulate per-result billing locally, run
+`ACTOR_TEST_PAY_PER_EVENT=true ACTOR_USE_CHARGING_LOG_DATASET=true npm start`
+with fresh storage and the sample input above. Check the `charging_log`
+dataset for the simulated charge. Normal local runs do not charge.
+
 ## Support maintenance
 
 If this tool helps your work, you can make a one-time contribution or support ongoing maintenance through [GitHub Sponsors](https://github.com/sponsors/defcron).
