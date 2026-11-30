@@ -45,5 +45,6 @@ exports WARC files or keeps an offsite replica, the offline archive QA kit
 checks inventory consistency, download integrity, and replica fixity. It runs
 locally on Python and comes with synthetic examples.
 
-[Buy the archive QA kit for 49 USDC on Base](https://shieldz.cash/unlock/1mCav-DyAr2vAsrYRm7i)
-or [request a scoped export and replay review](https://extension-release-review.defcronyke.workers.dev/#archive-replay-qa).
+- [Buy and download the kit for 49 USDC on Base](https://shieldz.cash/unlock/1mCav-DyAr2vAsrYRm7i).
+- [Order the kit with WURK delivery for US$49](https://wurk.fun/store/7997da61-1b95-4cd3-8b48-0c32216172de). WURK's x402 checkout supports USDC on Base and Solana.
+- [Request a scoped export and replay review](https://extension-release-review.defcronyke.workers.dev/#archive-replay-qa).
