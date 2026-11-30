@@ -28,9 +28,22 @@ zero capture events. Apify displays the configured price on the listing.
 
 To simulate per-result billing locally, run
 `ACTOR_TEST_PAY_PER_EVENT=true ACTOR_USE_CHARGING_LOG_DATASET=true npm start`
-with fresh storage and the sample input above. Check the `charging_log`
-dataset for the simulated charge. Normal local runs do not charge.
+with fresh storage and the sample input above. Set `CRAWLEE_STORAGE_DIR` to
+isolate the input and datasets for each run. The example exports two rows
+and records two simulated charges in the `charging_log` dataset. Add
+`ACTOR_MAX_TOTAL_CHARGE_USD=1` to verify that only one row is exported at the
+SDK's simulated price of US$1 per event. Normal local runs do not charge.
 
 ## Support maintenance
 
 If this tool helps your work, you can make a one-time contribution or support ongoing maintenance through [GitHub Sponsors](https://github.com/sponsors/defcron).
+
+## Verify archive export files
+
+Use this Actor to find dated captures and their replay URLs. If your team also
+exports WARC files or keeps an offsite replica, the offline archive QA kit
+checks inventory consistency, download integrity, and replica fixity. It runs
+locally on Python and comes with synthetic examples.
+
+[Buy the archive QA kit for 49 USDC on Base](https://shieldz.cash/unlock/1mCav-DyAr2vAsrYRm7i)
+or [request a scoped export and replay review](https://extension-release-review.defcronyke.workers.dev/#archive-replay-qa).
